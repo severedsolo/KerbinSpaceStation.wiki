@@ -24,3 +24,7 @@ A) The contract needs the following:
 Q) **I've done all that, but I still can't make it work.**
 
 A) Then feel free to post on the thread/raise a github issue. PLEASE ensure you mention you have read the FAQ, or I am likely to ignore you.
+
+Q) **Is it safe to update from Version A to Version B?**
+
+A) I use [Semantic Versioning](semver.org). In short, if the first number doesn't change, it's probably safe to upgrade. If it does, then make sure you don't have any active contracts. So 1.0.3 to 2.0 **would** be a game breaking change. but 2.0 to 2.1 would not be.
