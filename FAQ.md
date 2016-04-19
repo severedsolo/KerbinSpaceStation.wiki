@@ -19,7 +19,7 @@ A) The contract needs the following:
   - a docking port, 
   - a science lab, 
   - a power source
-  - The Vessel type must be Station. This is the one people usually struggle with. Right click your command part and click "Rename Vessel", then select Station. This is VERY important to make other missions generate. Keep your vessel as a station, even if the game tries to change it.
+  - The Vessel type must be Station. This is the one people usually struggle with. Right click your command part while In-Flight and click "Rename Vessel", then select Station. This is VERY important to make other missions generate. Keep your vessel as a station, even if the game tries to change it.
   
 Q) **I've done all that, but I still can't make it work.**
 
