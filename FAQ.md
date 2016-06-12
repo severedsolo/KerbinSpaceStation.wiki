@@ -28,3 +28,7 @@ A) Then feel free to post on the thread/raise a github issue. PLEASE ensure you 
 Q) **Is it safe to update from Version A to Version B?**
 
 A) I use [Semantic Versioning](semver.org). In short, if the first number doesn't change, it's probably safe to upgrade. If it does, then make sure you don't have any active contracts. So 1.0.3 to 2.0 **would** be a game breaking change. but 2.0 to 2.1 would not be.
+
+Q) **Will Bases and Stations work with x mod?**
+
+A) Probably. If mods use stock part modules, or ones from the [supported mods](http://forum.kerbalspaceprogram.com/index.php?/topic/102390-10511x-contract-pack-bases-and-stations-322-010616-formerly-kerbin-space-station/) then it will work. If it doesn't, then I'm usually happy to add it. The only mod part I'm aware of that is explicity NOT supported is the USI Core Nuclear Reactors, because they use the same stock part module as ISRU so B&S would recognise ISRU as a power source (which is silly).
