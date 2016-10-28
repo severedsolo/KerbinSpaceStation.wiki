@@ -27,7 +27,7 @@ A) Then feel free to post on the thread/raise a github issue. PLEASE ensure you 
 
 Q) **Is it safe to update from Version A to Version B?**
 
-A) I use [Semantic Versioning](https://semver.org). In short, if the first number doesn't change, it's probably safe to upgrade. If it does, then make sure you don't have any active contracts. So 1.0.3 to 2.0 **would** be a game breaking change. but 2.0 to 2.1 would not be.
+A) I use [Semantic Versioning](http://semver.org). In short, if the first number doesn't change, it's probably safe to upgrade. If it does, then make sure you don't have any active contracts. So 1.0.3 to 2.0 **would** be a game breaking change. but 2.0 to 2.1 would not be.
 
 Q) **Will Bases and Stations work with x mod?**
 
